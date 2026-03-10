@@ -29,6 +29,7 @@ https://templatemo.com/tm-610-aurum-gold
                     <li><a href="#testimonials">Reviews</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
+
                 <div class="nav-cta">
                     <a href="#" class="btn btn-outline">Sell Gold</a>
                     <a href="#" class="btn btn-primary">Buy Gold</a>
@@ -82,6 +83,16 @@ https://templatemo.com/tm-610-aurum-gold
                     <p class="hero-desc">
                         Experience premium gold trading with competitive rates, secure storage, and expert guidance. Join thousands of investors who trust us with their precious metals portfolio.
                     </p>
+                    <?php
+                    $hour = date('H');
+                    if ($hour < 12) {
+                        echo "<h3>Dobré ráno</h3>";
+                    } elseif ($hour < 18) {
+                        echo "<h3>Dobrý deň</h3>";
+                    } else {
+                        echo "<h3>Dobrý večer</h3>";
+                    }
+                    ?> <br>
                     <div class="hero-actions">
                         <a href="#products" class="btn btn-primary">Explore Products</a>
                         <a href="#contact" class="btn btn-outline">Get Free Consultation</a>
